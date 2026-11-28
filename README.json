@@ -79,7 +79,7 @@
                 "open_issues": 202,
                 "owner": "wg",
                 "repo": "wrk",
-                "stars": 40429,
+                "stars": 40426,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:13:11.961Z"
@@ -100,7 +100,7 @@
                 "open_issues": 126,
                 "owner": "tsenart",
                 "repo": "vegeta",
-                "stars": 25261,
+                "stars": 25258,
                 "topics": [
                   "benchmarking",
                   "go",
@@ -210,10 +210,10 @@
                 "language": "Python",
                 "license": "GPL-2.0",
                 "last_commit": "2025-10-22T23:26:17Z",
-                "open_issues": 311,
+                "open_issues": 312,
                 "owner": "s3tools",
                 "repo": "s3cmd",
-                "stars": 4916,
+                "stars": 4915,
                 "topics": [
                   "backup",
                   "cli",
@@ -245,11 +245,11 @@
                 "id": 2909429,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T07:54:04Z",
-                "open_issues": 111,
+                "last_commit": "2026-11-28T19:03:37Z",
+                "open_issues": 107,
                 "owner": "nicolargo",
                 "repo": "glances",
-                "stars": 34015,
+                "stars": 34016,
                 "topics": [
                   "monitoring",
                   "multi-platform",
@@ -314,7 +314,7 @@
                 "open_issues": 0,
                 "owner": "mjolnirapp",
                 "repo": "mjolnir",
-                "stars": 5208,
+                "stars": 5209,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:13:11.961Z"
@@ -405,7 +405,7 @@
                 "open_issues": 185,
                 "owner": "mathiasbynens",
                 "repo": "dotfiles",
-                "stars": 31523,
+                "stars": 31524,
                 "topics": [
                   "bash",
                   "dotfiles",
@@ -1087,11 +1087,11 @@
                     "id": 41881900,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T20:53:11Z",
-                    "open_issues": 21905,
+                    "last_commit": "2026-11-28T19:12:37Z",
+                    "open_issues": 21927,
                     "owner": "microsoft",
                     "repo": "vscode",
-                    "stars": 195805,
+                    "stars": 195713,
                     "topics": [
                       "editor",
                       "electron",
@@ -1114,11 +1114,11 @@
                     "id": 60630844,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T08:18:48Z",
-                    "open_issues": 904,
+                    "last_commit": "2026-11-28T07:45:31Z",
+                    "open_issues": 907,
                     "owner": "microsoft",
                     "repo": "monaco-editor",
-                    "stars": 47015,
+                    "stars": 47018,
                     "topics": [
                       "browser",
                       "editor",
@@ -1154,10 +1154,10 @@
                 "language": "Shell",
                 "license": "MIT",
                 "last_commit": "2026-11-26T08:04:52Z",
-                "open_issues": 92,
+                "open_issues": 93,
                 "owner": "tj",
                 "repo": "git-extras",
-                "stars": 18135,
+                "stars": 18136,
                 "topics": [
                   "git"
                 ]
@@ -1180,7 +1180,7 @@
                 "open_issues": 152,
                 "owner": "sobolevn",
                 "repo": "git-secret",
-                "stars": 4061,
+                "stars": 4060,
                 "topics": [
                   "encryption",
                   "git",
@@ -1208,7 +1208,7 @@
                 "open_issues": 45,
                 "owner": "arc90",
                 "repo": "git-sweep",
-                "stars": 2729,
+                "stars": 2730,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:13:11.961Z"
@@ -1250,7 +1250,7 @@
                 "open_issues": 6,
                 "owner": "unixorn",
                 "repo": "git-extra-commands",
-                "stars": 1176,
+                "stars": 1177,
                 "topics": [
                   "antigen",
                   "bash",
@@ -1400,7 +1400,7 @@
                 "open_issues": 1,
                 "owner": "ml-tooling",
                 "repo": "ml-workspace",
-                "stars": 3553,
+                "stars": 3552,
                 "topics": [
                   "anaconda",
                   "data-analysis",
@@ -1508,7 +1508,7 @@
                 "open_issues": 932,
                 "owner": "hakimel",
                 "repo": "reveal.js",
-                "stars": 72644,
+                "stars": 72642,
                 "topics": [
                   "presentations",
                   "slides",
@@ -1533,7 +1533,7 @@
                 "open_issues": 61,
                 "owner": "impress",
                 "repo": "impress.js",
-                "stars": 38154,
+                "stars": 38151,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:13:11.961Z"
@@ -1554,7 +1554,7 @@
                 "open_issues": 181,
                 "owner": "gnab",
                 "repo": "remark",
-                "stars": 13000,
+                "stars": 12999,
                 "topics": [
                   "html",
                   "javascript",
@@ -1632,7 +1632,7 @@
                 "open_issues": 6,
                 "owner": "bespokejs",
                 "repo": "bespoke",
-                "stars": 4791,
+                "stars": 4790,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:13:11.961Z"
@@ -1729,16 +1729,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "🙃   A delightful community-driven (with 2,500+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+                "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
                 "homepage": "https://ohmyz.sh",
                 "id": 291137,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-26T15:29:17Z",
-                "open_issues": 186,
+                "last_commit": "2026-11-28T04:26:18Z",
+                "open_issues": 114,
                 "owner": "ohmyzsh",
                 "repo": "ohmyzsh",
-                "stars": 190940,
+                "stars": 190851,
                 "topics": [
                   "cli",
                   "cli-app",
@@ -1771,11 +1771,11 @@
                 "id": 6731432,
                 "language": "Haskell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T18:46:58Z",
-                "open_issues": 1056,
+                "last_commit": "2026-11-28T19:31:50Z",
+                "open_issues": 1055,
                 "owner": "koalaman",
                 "repo": "shellcheck",
-                "stars": 40396,
+                "stars": 40399,
                 "topics": [
                   "bash",
                   "developer-tools",
@@ -1800,10 +1800,10 @@
                 "language": "Rust",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T08:38:35Z",
-                "open_issues": 586,
+                "open_issues": 589,
                 "owner": "fish-shell",
                 "repo": "fish-shell",
-                "stars": 34559,
+                "stars": 34563,
                 "topics": [
                   "fish",
                   "rust",
@@ -1826,10 +1826,10 @@
                 "language": "Shell",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-27T17:07:43Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "unixorn",
                 "repo": "awesome-zsh-plugins",
-                "stars": 18158,
+                "stars": 18157,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1864,7 +1864,7 @@
                 "open_issues": 9,
                 "owner": "oh-my-fish",
                 "repo": "oh-my-fish",
-                "stars": 11424,
+                "stars": 11425,
                 "topics": [
                   "fish",
                   "fishshell",
@@ -1987,10 +1987,10 @@
                 "language": "Rust",
                 "license": "Unlicense",
                 "last_commit": "2026-11-24T14:57:01Z",
-                "open_issues": 82,
+                "open_issues": 84,
                 "owner": "BurntSushi",
                 "repo": "ripgrep",
-                "stars": 70408,
+                "stars": 70426,
                 "topics": [
                   "cli",
                   "command-line",
@@ -2022,7 +2022,7 @@
                 "open_issues": 565,
                 "owner": "ggreer",
                 "repo": "the_silver_searcher",
-                "stars": 27121,
+                "stars": 27120,
                 "topics": [
                   "ag",
                   "c",
@@ -2046,8 +2046,8 @@
                 "id": 20553267,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-21T00:52:19Z",
-                "open_issues": 3,
+                "last_commit": "2026-11-28T00:52:15Z",
+                "open_issues": 4,
                 "owner": "peco",
                 "repo": "peco",
                 "stars": 7912,
@@ -2095,16 +2095,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "🙃   A delightful community-driven (with 2,500+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+                "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
                 "homepage": "https://ohmyz.sh",
                 "id": 291137,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-26T15:29:17Z",
-                "open_issues": 186,
+                "last_commit": "2026-11-28T04:26:18Z",
+                "open_issues": 114,
                 "owner": "ohmyzsh",
                 "repo": "ohmyzsh",
-                "stars": 190940,
+                "stars": 190851,
                 "topics": [
                   "cli",
                   "cli-app",
@@ -2138,10 +2138,10 @@
                 "language": "Rust",
                 "license": "MIT",
                 "last_commit": "2026-11-25T22:20:39Z",
-                "open_issues": 166,
+                "open_issues": 165,
                 "owner": "ajeetdsouza",
                 "repo": "zoxide",
-                "stars": 40812,
+                "stars": 40833,
                 "topics": [
                   "autojump",
                   "bash",
@@ -2291,11 +2291,11 @@
                 "id": 6930489,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T17:35:41Z",
+                "last_commit": "2026-11-28T17:36:02Z",
                 "open_issues": 261,
                 "owner": "meta",
                 "repo": "watchman",
-                "stars": 13774,
+                "stars": 13777,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:13:11.961Z"
@@ -2426,7 +2426,7 @@
                 "open_issues": 63,
                 "owner": "zalando",
                 "repo": "zappr",
-                "stars": 538,
+                "stars": 537,
                 "topics": [
                   "agent",
                   "developer-infrastructure",
@@ -2534,7 +2534,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:05:51.922Z",
+    "last_updated": "2026-11-28T19:54:27.766Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome tools, resources and workflow tips making an awesome development environment.",
